@@ -13,7 +13,7 @@ Folgende Vorraussetzungen sind für das ContentOverview Plugin notwendig:
 - Foundation Framework
 
 ## Download
-[ContentOverview_v0.1.2014-04-14.zip](https://github.com/devmount-mozilo/ContentOverview/archive/master.zip) [17.64 KB]
+[ContentOverview-master.zip](https://github.com/devmount-mozilo/ContentOverview/archive/master.zip) [~32 KB]
 
 ## Installation
 
