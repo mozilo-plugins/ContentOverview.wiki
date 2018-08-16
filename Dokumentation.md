@@ -83,3 +83,13 @@ http://foundation.zurb.com
 #### Sprachen
 Frontend: Deutsch
 Backend: Deutsch
+
+---
+
+Falls dir dieses Plugin gefällt — ich freue mich immer über eine kleine Unterstützung:
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/devmount" target="_blank">
+  <img alt="Spendiere mir einen Kaffee" title="Spendiere mir einen Kaffee" src="https://user-images.githubusercontent.com/5441654/44213163-60a91100-a16d-11e8-9d5d-7d862cae7b7c.png">
+  </a>
+</p>
